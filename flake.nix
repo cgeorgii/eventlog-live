@@ -40,5 +40,11 @@
           inherit eventlog-live eventlog-live-otelcol;
         };
       }
-    );
+    )
+    // {
+      lib.dashboards = {
+        heap = ./nix/eventlog-live-otelcol/config/grafana-dashboards-eventlog-heap.json;
+        threads = ./nix/eventlog-live-otelcol/config/grafana-dashboards-eventlog-threads.json;
+      };
+    };
 }
